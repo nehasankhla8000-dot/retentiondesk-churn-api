@@ -1,9 +1,0 @@
-Independent rebuild record
-
-A fresh CPython 3.14.8 environment installed only the pinned requirements-checks.txt
-closure. Retraining reproduced every held-out metric and policy cutoff exactly.
-All 14 behavioral checks passed; pip check found no broken requirements.
-The report exporter produced an eight-page static PDF with working title-page and
-Section 6 links during QA. No form fields were present. The personal repository URL
-is still required to export the actual LMS submission; no student repository is
-created or claimed by this package.
