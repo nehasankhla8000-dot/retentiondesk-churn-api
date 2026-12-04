@@ -1,0 +1,26 @@
+IRANIAN CHURN / ATTRIBUTED SOURCE
+
+Iranian Churn [Dataset]. (2020). UCI Machine Learning Repository.
+DOI: https://doi.org/10.24432/C5JW3Z
+Dataset page: https://archive.ics.uci.edu/dataset/563/iranian+churn+datase
+CSV: https://archive.ics.uci.edu/static/public/563/data.csv
+License: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Retrieved 5 December 2026. The original CSV is distributed unchanged as customer_churn.csv.
+Its SHA-256 is stored in source.json and checked before fitting.
+
+Source documentation places the features in months 1-9 and the outcome at month 12,
+providing a three-month planning gap. This statement cannot be independently audited
+from a file without timestamps. The experiment therefore uses a stratified grouped
+cross-sectional evaluation and makes no prospective or geographical-transfer claim.
+
+Column whitespace is normalized in memory, then nine inputs are renamed to the API
+contract. Churn is the target. Status is excluded conservatively; Age and Age Group
+are not needed; Customer Value is omitted because its calculation is undocumented.
+Tariff codes represent payment-plan categories. Charge Amount is an ordinal band,
+not currency; this file contains band 10 despite the source's description of 0-9.
+
+No feature rows are silently removed. Groups are exact matches on the nine selected
+inputs, so customers with indistinguishable profiles remain in one partition even
+when their labels conflict. That prevents repeated profiles from creating optimistic
+test scores while preserving the original row-weighted population. Group hashes
+and case IDs are derived local references, not recovered customer identities.

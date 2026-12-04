@@ -1,0 +1,4202 @@
+[
+  {
+    "case_id": "case-00001",
+    "snapshot": {
+      "failed_calls": 8,
+      "complaint": 0,
+      "tenure_months": 38,
+      "charge_band": 0,
+      "talk_seconds": 4370,
+      "call_count": 71,
+      "sms_count": 5,
+      "distinct_numbers": 17,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00003",
+    "snapshot": {
+      "failed_calls": 10,
+      "complaint": 0,
+      "tenure_months": 37,
+      "charge_band": 0,
+      "talk_seconds": 2453,
+      "call_count": 60,
+      "sms_count": 359,
+      "distinct_numbers": 24,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00010",
+    "snapshot": {
+      "failed_calls": 7,
+      "complaint": 0,
+      "tenure_months": 38,
+      "charge_band": 1,
+      "talk_seconds": 4515,
+      "call_count": 83,
+      "sms_count": 2,
+      "distinct_numbers": 25,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00015",
+    "snapshot": {
+      "failed_calls": 9,
+      "complaint": 0,
+      "tenure_months": 37,
+      "charge_band": 0,
+      "talk_seconds": 15485,
+      "call_count": 182,
+      "sms_count": 150,
+      "distinct_numbers": 30,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00020",
+    "snapshot": {
+      "failed_calls": 3,
+      "complaint": 0,
+      "tenure_months": 37,
+      "charge_band": 0,
+      "talk_seconds": 7508,
+      "call_count": 127,
+      "sms_count": 384,
+      "distinct_numbers": 43,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00022",
+    "snapshot": {
+      "failed_calls": 8,
+      "complaint": 0,
+      "tenure_months": 37,
+      "charge_band": 1,
+      "talk_seconds": 6718,
+      "call_count": 75,
+      "sms_count": 108,
+      "distinct_numbers": 37,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00023",
+    "snapshot": {
+      "failed_calls": 23,
+      "complaint": 1,
+      "tenure_months": 33,
+      "charge_band": 0,
+      "talk_seconds": 955,
+      "call_count": 47,
+      "sms_count": 16,
+      "distinct_numbers": 17,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00028",
+    "snapshot": {
+      "failed_calls": 9,
+      "complaint": 1,
+      "tenure_months": 36,
+      "charge_band": 0,
+      "talk_seconds": 2268,
+      "call_count": 44,
+      "sms_count": 34,
+      "distinct_numbers": 31,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00036",
+    "snapshot": {
+      "failed_calls": 2,
+      "complaint": 0,
+      "tenure_months": 36,
+      "charge_band": 0,
+      "talk_seconds": 3718,
+      "call_count": 82,
+      "sms_count": 2,
+      "distinct_numbers": 28,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00051",
+    "snapshot": {
+      "failed_calls": 11,
+      "complaint": 0,
+      "tenure_months": 40,
+      "charge_band": 1,
+      "talk_seconds": 4430,
+      "call_count": 74,
+      "sms_count": 10,
+      "distinct_numbers": 19,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00058",
+    "snapshot": {
+      "failed_calls": 16,
+      "complaint": 0,
+      "tenure_months": 39,
+      "charge_band": 3,
+      "talk_seconds": 9175,
+      "call_count": 124,
+      "sms_count": 149,
+      "distinct_numbers": 45,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00066",
+    "snapshot": {
+      "failed_calls": 6,
+      "complaint": 0,
+      "tenure_months": 39,
+      "charge_band": 2,
+      "talk_seconds": 6560,
+      "call_count": 89,
+      "sms_count": 191,
+      "distinct_numbers": 28,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00068",
+    "snapshot": {
+      "failed_calls": 5,
+      "complaint": 0,
+      "tenure_months": 40,
+      "charge_band": 1,
+      "talk_seconds": 770,
+      "call_count": 17,
+      "sms_count": 18,
+      "distinct_numbers": 10,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00069",
+    "snapshot": {
+      "failed_calls": 3,
+      "complaint": 1,
+      "tenure_months": 39,
+      "charge_band": 1,
+      "talk_seconds": 60,
+      "call_count": 3,
+      "sms_count": 5,
+      "distinct_numbers": 2,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00070",
+    "snapshot": {
+      "failed_calls": 6,
+      "complaint": 0,
+      "tenure_months": 39,
+      "charge_band": 1,
+      "talk_seconds": 7568,
+      "call_count": 130,
+      "sms_count": 389,
+      "distinct_numbers": 45,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00072",
+    "snapshot": {
+      "failed_calls": 11,
+      "complaint": 0,
+      "tenure_months": 39,
+      "charge_band": 2,
+      "talk_seconds": 6778,
+      "call_count": 78,
+      "sms_count": 113,
+      "distinct_numbers": 39,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00084",
+    "snapshot": {
+      "failed_calls": 28,
+      "complaint": 0,
+      "tenure_months": 33,
+      "charge_band": 4,
+      "talk_seconds": 16135,
+      "call_count": 241,
+      "sms_count": 5,
+      "distinct_numbers": 82,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00088",
+    "snapshot": {
+      "failed_calls": 9,
+      "complaint": 0,
+      "tenure_months": 38,
+      "charge_band": 1,
+      "talk_seconds": 2840,
+      "call_count": 56,
+      "sms_count": 180,
+      "distinct_numbers": 25,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00093",
+    "snapshot": {
+      "failed_calls": 13,
+      "complaint": 0,
+      "tenure_months": 27,
+      "charge_band": 1,
+      "talk_seconds": 1285,
+      "call_count": 35,
+      "sms_count": 24,
+      "distinct_numbers": 15,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00098",
+    "snapshot": {
+      "failed_calls": 11,
+      "complaint": 0,
+      "tenure_months": 18,
+      "charge_band": 4,
+      "talk_seconds": 2913,
+      "call_count": 48,
+      "sms_count": 36,
+      "distinct_numbers": 21,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00106",
+    "snapshot": {
+      "failed_calls": 8,
+      "complaint": 0,
+      "tenure_months": 36,
+      "charge_band": 0,
+      "talk_seconds": 3715,
+      "call_count": 79,
+      "sms_count": 27,
+      "distinct_numbers": 26,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00108",
+    "snapshot": {
+      "failed_calls": 10,
+      "complaint": 0,
+      "tenure_months": 35,
+      "charge_band": 1,
+      "talk_seconds": 9055,
+      "call_count": 118,
+      "sms_count": 139,
+      "distinct_numbers": 41,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00109",
+    "snapshot": {
+      "failed_calls": 4,
+      "complaint": 0,
+      "tenure_months": 36,
+      "charge_band": 0,
+      "talk_seconds": 13713,
+      "call_count": 166,
+      "sms_count": 0,
+      "distinct_numbers": 42,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00116",
+    "snapshot": {
+      "failed_calls": 0,
+      "complaint": 0,
+      "tenure_months": 35,
+      "charge_band": 0,
+      "talk_seconds": 6440,
+      "call_count": 83,
+      "sms_count": 181,
+      "distinct_numbers": 24,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00119",
+    "snapshot": {
+      "failed_calls": 0,
+      "complaint": 0,
+      "tenure_months": 35,
+      "charge_band": 0,
+      "talk_seconds": 0,
+      "call_count": 0,
+      "sms_count": 0,
+      "distinct_numbers": 0,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00129",
+    "snapshot": {
+      "failed_calls": 0,
+      "complaint": 1,
+      "tenure_months": 34,
+      "charge_band": 0,
+      "talk_seconds": 0,
+      "call_count": 0,
+      "sms_count": 0,
+      "distinct_numbers": 0,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00130",
+    "snapshot": {
+      "failed_calls": 0,
+      "complaint": 0,
+      "tenure_months": 34,
+      "charge_band": 0,
+      "talk_seconds": 1608,
+      "call_count": 22,
+      "sms_count": 0,
+      "distinct_numbers": 4,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00131",
+    "snapshot": {
+      "failed_calls": 0,
+      "complaint": 0,
+      "tenure_months": 31,
+      "charge_band": 0,
+      "talk_seconds": 6725,
+      "call_count": 94,
+      "sms_count": 9,
+      "distinct_numbers": 20,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00135",
+    "snapshot": {
+      "failed_calls": 3,
+      "complaint": 0,
+      "tenure_months": 32,
+      "charge_band": 2,
+      "talk_seconds": 6905,
+      "call_count": 113,
+      "sms_count": 266,
+      "distinct_numbers": 31,
+      "tariff": 2
+    }
+  },
+  {
+    "case_id": "case-00148",
+    "snapshot": {
+      "failed_calls": 5,
+      "complaint": 0,
+      "tenure_months": 14,
+      "charge_band": 2,
+      "talk_seconds": 2793,
+      "call_count": 42,
+      "sms_count": 26,
+      "distinct_numbers": 17,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00155",
+    "snapshot": {
+      "failed_calls": 4,
+      "complaint": 0,
+      "tenure_months": 42,
+      "charge_band": 1,
+      "talk_seconds": 2473,
+      "call_count": 60,
+      "sms_count": 12,
+      "distinct_numbers": 37,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00161",
+    "snapshot": {
+      "failed_calls": 7,
+      "complaint": 0,
+      "tenure_months": 42,
+      "charge_band": 1,
+      "talk_seconds": 5998,
+      "call_count": 97,
+      "sms_count": 17,
+      "distinct_numbers": 16,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00165",
+    "snapshot": {
+      "failed_calls": 10,
+      "complaint": 0,
+      "tenure_months": 41,
+      "charge_band": 1,
+      "talk_seconds": 15565,
+      "call_count": 184,
+      "sms_count": 160,
+      "distinct_numbers": 34,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00166",
+    "snapshot": {
+      "failed_calls": 4,
+      "complaint": 0,
+      "tenure_months": 41,
+      "charge_band": 2,
+      "talk_seconds": 6580,
+      "call_count": 88,
+      "sms_count": 196,
+      "distinct_numbers": 30,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00169",
+    "snapshot": {
+      "failed_calls": 1,
+      "complaint": 0,
+      "tenure_months": 41,
+      "charge_band": 0,
+      "talk_seconds": 80,
+      "call_count": 2,
+      "sms_count": 10,
+      "distinct_numbers": 4,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00171",
+    "snapshot": {
+      "failed_calls": 8,
+      "complaint": 0,
+      "tenure_months": 41,
+      "charge_band": 2,
+      "talk_seconds": 11545,
+      "call_count": 156,
+      "sms_count": 21,
+      "distinct_numbers": 51,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00173",
+    "snapshot": {
+      "failed_calls": 24,
+      "complaint": 1,
+      "tenure_months": 37,
+      "charge_band": 0,
+      "talk_seconds": 1035,
+      "call_count": 49,
+      "sms_count": 26,
+      "distinct_numbers": 21,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00175",
+    "snapshot": {
+      "failed_calls": 14,
+      "complaint": 0,
+      "tenure_months": 40,
+      "charge_band": 2,
+      "talk_seconds": 5898,
+      "call_count": 100,
+      "sms_count": 36,
+      "distinct_numbers": 28,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00180",
+    "snapshot": {
+      "failed_calls": 2,
+      "complaint": 0,
+      "tenure_months": 40,
+      "charge_band": 1,
+      "talk_seconds": 1748,
+      "call_count": 27,
+      "sms_count": 10,
+      "distinct_numbers": 10,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00194",
+    "snapshot": {
+      "failed_calls": 3,
+      "complaint": 0,
+      "tenure_months": 29,
+      "charge_band": 1,
+      "talk_seconds": 3305,
+      "call_count": 63,
+      "sms_count": 18,
+      "distinct_numbers": 27,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00196",
+    "snapshot": {
+      "failed_calls": 17,
+      "complaint": 0,
+      "tenure_months": 21,
+      "charge_band": 2,
+      "talk_seconds": 6473,
+      "call_count": 143,
+      "sms_count": 95,
+      "distinct_numbers": 46,
+      "tariff": 2
+    }
+  },
+  {
+    "case_id": "case-00199",
+    "snapshot": {
+      "failed_calls": 3,
+      "complaint": 0,
+      "tenure_months": 13,
+      "charge_band": 2,
+      "talk_seconds": 4470,
+      "call_count": 42,
+      "sms_count": 225,
+      "distinct_numbers": 14,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00200",
+    "snapshot": {
+      "failed_calls": 4,
+      "complaint": 0,
+      "tenure_months": 13,
+      "charge_band": 2,
+      "talk_seconds": 1568,
+      "call_count": 21,
+      "sms_count": 10,
+      "distinct_numbers": 11,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00201",
+    "snapshot": {
+      "failed_calls": 7,
+      "complaint": 0,
+      "tenure_months": 34,
+      "charge_band": 0,
+      "talk_seconds": 4290,
+      "call_count": 69,
+      "sms_count": 0,
+      "distinct_numbers": 13,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00202",
+    "snapshot": {
+      "failed_calls": 0,
+      "complaint": 0,
+      "tenure_months": 35,
+      "charge_band": 0,
+      "talk_seconds": 0,
+      "call_count": 0,
+      "sms_count": 0,
+      "distinct_numbers": 0,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00203",
+    "snapshot": {
+      "failed_calls": 9,
+      "complaint": 0,
+      "tenure_months": 33,
+      "charge_band": 0,
+      "talk_seconds": 2373,
+      "call_count": 58,
+      "sms_count": 349,
+      "distinct_numbers": 20,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00205",
+    "snapshot": {
+      "failed_calls": 2,
+      "complaint": 0,
+      "tenure_months": 34,
+      "charge_band": 0,
+      "talk_seconds": 2313,
+      "call_count": 56,
+      "sms_count": 0,
+      "distinct_numbers": 29,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00209",
+    "snapshot": {
+      "failed_calls": 6,
+      "complaint": 0,
+      "tenure_months": 34,
+      "charge_band": 0,
+      "talk_seconds": 13693,
+      "call_count": 167,
+      "sms_count": 0,
+      "distinct_numbers": 40,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00211",
+    "snapshot": {
+      "failed_calls": 5,
+      "complaint": 0,
+      "tenure_months": 34,
+      "charge_band": 0,
+      "talk_seconds": 5838,
+      "call_count": 93,
+      "sms_count": 0,
+      "distinct_numbers": 8,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00215",
+    "snapshot": {
+      "failed_calls": 8,
+      "complaint": 0,
+      "tenure_months": 33,
+      "charge_band": 0,
+      "talk_seconds": 15405,
+      "call_count": 180,
+      "sms_count": 140,
+      "distinct_numbers": 26,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00227",
+    "snapshot": {
+      "failed_calls": 8,
+      "complaint": 1,
+      "tenure_months": 31,
+      "charge_band": 0,
+      "talk_seconds": 2910,
+      "call_count": 39,
+      "sms_count": 0,
+      "distinct_numbers": 12,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00229",
+    "snapshot": {
+      "failed_calls": 0,
+      "complaint": 1,
+      "tenure_months": 32,
+      "charge_band": 0,
+      "talk_seconds": 0,
+      "call_count": 0,
+      "sms_count": 0,
+      "distinct_numbers": 0,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00230",
+    "snapshot": {
+      "failed_calls": 0,
+      "complaint": 0,
+      "tenure_months": 32,
+      "charge_band": 0,
+      "talk_seconds": 1588,
+      "call_count": 23,
+      "sms_count": 0,
+      "distinct_numbers": 2,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00234",
+    "snapshot": {
+      "failed_calls": 24,
+      "complaint": 0,
+      "tenure_months": 27,
+      "charge_band": 2,
+      "talk_seconds": 15995,
+      "call_count": 236,
+      "sms_count": 0,
+      "distinct_numbers": 76,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00238",
+    "snapshot": {
+      "failed_calls": 5,
+      "complaint": 0,
+      "tenure_months": 32,
+      "charge_band": 0,
+      "talk_seconds": 2700,
+      "call_count": 51,
+      "sms_count": 165,
+      "distinct_numbers": 19,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00240",
+    "snapshot": {
+      "failed_calls": 3,
+      "complaint": 0,
+      "tenure_months": 22,
+      "charge_band": 0,
+      "talk_seconds": 1488,
+      "call_count": 37,
+      "sms_count": 20,
+      "distinct_numbers": 64,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00246",
+    "snapshot": {
+      "failed_calls": 15,
+      "complaint": 0,
+      "tenure_months": 13,
+      "charge_band": 0,
+      "talk_seconds": 6313,
+      "call_count": 139,
+      "sms_count": 75,
+      "distinct_numbers": 38,
+      "tariff": 2
+    }
+  },
+  {
+    "case_id": "case-00247",
+    "snapshot": {
+      "failed_calls": 11,
+      "complaint": 0,
+      "tenure_months": 11,
+      "charge_band": 0,
+      "talk_seconds": 8853,
+      "call_count": 169,
+      "sms_count": 63,
+      "distinct_numbers": 36,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00248",
+    "snapshot": {
+      "failed_calls": 7,
+      "complaint": 0,
+      "tenure_months": 12,
+      "charge_band": 2,
+      "talk_seconds": 2773,
+      "call_count": 43,
+      "sms_count": 21,
+      "distinct_numbers": 15,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00253",
+    "snapshot": {
+      "failed_calls": 15,
+      "complaint": 0,
+      "tenure_months": 43,
+      "charge_band": 1,
+      "talk_seconds": 2713,
+      "call_count": 70,
+      "sms_count": 374,
+      "distinct_numbers": 30,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00254",
+    "snapshot": {
+      "failed_calls": 15,
+      "complaint": 0,
+      "tenure_months": 44,
+      "charge_band": 1,
+      "talk_seconds": 4458,
+      "call_count": 76,
+      "sms_count": 16,
+      "distinct_numbers": 41,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00260",
+    "snapshot": {
+      "failed_calls": 12,
+      "complaint": 0,
+      "tenure_months": 44,
+      "charge_band": 2,
+      "talk_seconds": 4775,
+      "call_count": 93,
+      "sms_count": 17,
+      "distinct_numbers": 31,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00262",
+    "snapshot": {
+      "failed_calls": 14,
+      "complaint": 1,
+      "tenure_months": 44,
+      "charge_band": 0,
+      "talk_seconds": 2498,
+      "call_count": 64,
+      "sms_count": 23,
+      "distinct_numbers": 23,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00268",
+    "snapshot": {
+      "failed_calls": 7,
+      "complaint": 0,
+      "tenure_months": 44,
+      "charge_band": 0,
+      "talk_seconds": 970,
+      "call_count": 24,
+      "sms_count": 28,
+      "distinct_numbers": 14,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00271",
+    "snapshot": {
+      "failed_calls": 12,
+      "complaint": 0,
+      "tenure_months": 43,
+      "charge_band": 2,
+      "talk_seconds": 11725,
+      "call_count": 164,
+      "sms_count": 26,
+      "distinct_numbers": 53,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00273",
+    "snapshot": {
+      "failed_calls": 28,
+      "complaint": 1,
+      "tenure_months": 39,
+      "charge_band": 0,
+      "talk_seconds": 1215,
+      "call_count": 57,
+      "sms_count": 31,
+      "distinct_numbers": 23,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00279",
+    "snapshot": {
+      "failed_calls": 5,
+      "complaint": 0,
+      "tenure_months": 42,
+      "charge_band": 0,
+      "talk_seconds": 393,
+      "call_count": 12,
+      "sms_count": 15,
+      "distinct_numbers": 8,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00288",
+    "snapshot": {
+      "failed_calls": 11,
+      "complaint": 0,
+      "tenure_months": 42,
+      "charge_band": 1,
+      "talk_seconds": 3040,
+      "call_count": 63,
+      "sms_count": 190,
+      "distinct_numbers": 29,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00290",
+    "snapshot": {
+      "failed_calls": 9,
+      "complaint": 0,
+      "tenure_months": 32,
+      "charge_band": 1,
+      "talk_seconds": 1828,
+      "call_count": 49,
+      "sms_count": 45,
+      "distinct_numbers": 74,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00291",
+    "snapshot": {
+      "failed_calls": 16,
+      "complaint": 0,
+      "tenure_months": 33,
+      "charge_band": 0,
+      "talk_seconds": 960,
+      "call_count": 35,
+      "sms_count": 25,
+      "distinct_numbers": 13,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00298",
+    "snapshot": {
+      "failed_calls": 13,
+      "complaint": 0,
+      "tenure_months": 22,
+      "charge_band": 4,
+      "talk_seconds": 3113,
+      "call_count": 55,
+      "sms_count": 46,
+      "distinct_numbers": 25,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00303",
+    "snapshot": {
+      "failed_calls": 5,
+      "complaint": 0,
+      "tenure_months": 31,
+      "charge_band": 0,
+      "talk_seconds": 2193,
+      "call_count": 50,
+      "sms_count": 344,
+      "distinct_numbers": 18,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00305",
+    "snapshot": {
+      "failed_calls": 0,
+      "complaint": 0,
+      "tenure_months": 32,
+      "charge_band": 0,
+      "talk_seconds": 2133,
+      "call_count": 48,
+      "sms_count": 0,
+      "distinct_numbers": 27,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00307",
+    "snapshot": {
+      "failed_calls": 0,
+      "complaint": 0,
+      "tenure_months": 32,
+      "charge_band": 0,
+      "talk_seconds": 2100,
+      "call_count": 29,
+      "sms_count": 270,
+      "distinct_numbers": 12,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00311",
+    "snapshot": {
+      "failed_calls": 1,
+      "complaint": 0,
+      "tenure_months": 32,
+      "charge_band": 0,
+      "talk_seconds": 5658,
+      "call_count": 85,
+      "sms_count": 0,
+      "distinct_numbers": 6,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00317",
+    "snapshot": {
+      "failed_calls": 0,
+      "complaint": 0,
+      "tenure_months": 31,
+      "charge_band": 0,
+      "talk_seconds": 615,
+      "call_count": 4,
+      "sms_count": 0,
+      "distinct_numbers": 5,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00324",
+    "snapshot": {
+      "failed_calls": 16,
+      "complaint": 0,
+      "tenure_months": 30,
+      "charge_band": 7,
+      "talk_seconds": 10175,
+      "call_count": 83,
+      "sms_count": 0,
+      "distinct_numbers": 36,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00328",
+    "snapshot": {
+      "failed_calls": 4,
+      "complaint": 1,
+      "tenure_months": 30,
+      "charge_band": 0,
+      "talk_seconds": 2008,
+      "call_count": 34,
+      "sms_count": 19,
+      "distinct_numbers": 25,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00331",
+    "snapshot": {
+      "failed_calls": 0,
+      "complaint": 0,
+      "tenure_months": 27,
+      "charge_band": 0,
+      "talk_seconds": 6525,
+      "call_count": 87,
+      "sms_count": 0,
+      "distinct_numbers": 16,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00338",
+    "snapshot": {
+      "failed_calls": 1,
+      "complaint": 0,
+      "tenure_months": 30,
+      "charge_band": 0,
+      "talk_seconds": 2520,
+      "call_count": 43,
+      "sms_count": 160,
+      "distinct_numbers": 17,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00343",
+    "snapshot": {
+      "failed_calls": 5,
+      "complaint": 0,
+      "tenure_months": 19,
+      "charge_band": 0,
+      "talk_seconds": 965,
+      "call_count": 22,
+      "sms_count": 4,
+      "distinct_numbers": 7,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00345",
+    "snapshot": {
+      "failed_calls": 0,
+      "complaint": 0,
+      "tenure_months": 12,
+      "charge_band": 0,
+      "talk_seconds": 1435,
+      "call_count": 16,
+      "sms_count": 13,
+      "distinct_numbers": 8,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00350",
+    "snapshot": {
+      "failed_calls": 0,
+      "complaint": 1,
+      "tenure_months": 3,
+      "charge_band": 0,
+      "talk_seconds": 1228,
+      "call_count": 9,
+      "sms_count": 0,
+      "distinct_numbers": 1,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00358",
+    "snapshot": {
+      "failed_calls": 15,
+      "complaint": 0,
+      "tenure_months": 40,
+      "charge_band": 2,
+      "talk_seconds": 9295,
+      "call_count": 129,
+      "sms_count": 155,
+      "distinct_numbers": 48,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00365",
+    "snapshot": {
+      "failed_calls": 11,
+      "complaint": 0,
+      "tenure_months": 40,
+      "charge_band": 0,
+      "talk_seconds": 15665,
+      "call_count": 190,
+      "sms_count": 161,
+      "distinct_numbers": 35,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00366",
+    "snapshot": {
+      "failed_calls": 5,
+      "complaint": 0,
+      "tenure_months": 40,
+      "charge_band": 1,
+      "talk_seconds": 6680,
+      "call_count": 94,
+      "sms_count": 197,
+      "distinct_numbers": 31,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00367",
+    "snapshot": {
+      "failed_calls": 2,
+      "complaint": 0,
+      "tenure_months": 40,
+      "charge_band": 0,
+      "talk_seconds": 1055,
+      "call_count": 22,
+      "sms_count": 11,
+      "distinct_numbers": 16,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00369",
+    "snapshot": {
+      "failed_calls": 2,
+      "complaint": 0,
+      "tenure_months": 40,
+      "charge_band": 0,
+      "talk_seconds": 180,
+      "call_count": 8,
+      "sms_count": 11,
+      "distinct_numbers": 5,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00370",
+    "snapshot": {
+      "failed_calls": 5,
+      "complaint": 0,
+      "tenure_months": 40,
+      "charge_band": 0,
+      "talk_seconds": 7688,
+      "call_count": 135,
+      "sms_count": 395,
+      "distinct_numbers": 48,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00378",
+    "snapshot": {
+      "failed_calls": 11,
+      "complaint": 1,
+      "tenure_months": 39,
+      "charge_band": 0,
+      "talk_seconds": 2448,
+      "call_count": 52,
+      "sms_count": 45,
+      "distinct_numbers": 36,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00381",
+    "snapshot": {
+      "failed_calls": 5,
+      "complaint": 0,
+      "tenure_months": 36,
+      "charge_band": 1,
+      "talk_seconds": 6965,
+      "call_count": 105,
+      "sms_count": 25,
+      "distinct_numbers": 27,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00383",
+    "snapshot": {
+      "failed_calls": 2,
+      "complaint": 0,
+      "tenure_months": 39,
+      "charge_band": 1,
+      "talk_seconds": 518,
+      "call_count": 12,
+      "sms_count": 15,
+      "distinct_numbers": 7,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00384",
+    "snapshot": {
+      "failed_calls": 27,
+      "complaint": 1,
+      "tenure_months": 34,
+      "charge_band": 3,
+      "talk_seconds": 16255,
+      "call_count": 246,
+      "sms_count": 11,
+      "distinct_numbers": 85,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00387",
+    "snapshot": {
+      "failed_calls": 5,
+      "complaint": 0,
+      "tenure_months": 38,
+      "charge_band": 0,
+      "talk_seconds": 1845,
+      "call_count": 52,
+      "sms_count": 49,
+      "distinct_numbers": 25,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00396",
+    "snapshot": {
+      "failed_calls": 18,
+      "complaint": 0,
+      "tenure_months": 20,
+      "charge_band": 1,
+      "talk_seconds": 6573,
+      "call_count": 149,
+      "sms_count": 96,
+      "distinct_numbers": 47,
+      "tariff": 2
+    }
+  },
+  {
+    "case_id": "case-00398",
+    "snapshot": {
+      "failed_calls": 10,
+      "complaint": 0,
+      "tenure_months": 19,
+      "charge_band": 3,
+      "talk_seconds": 3033,
+      "call_count": 53,
+      "sms_count": 42,
+      "distinct_numbers": 24,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00402",
+    "snapshot": {
+      "failed_calls": 0,
+      "complaint": 0,
+      "tenure_months": 36,
+      "charge_band": 0,
+      "talk_seconds": 0,
+      "call_count": 0,
+      "sms_count": 0,
+      "distinct_numbers": 0,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00403",
+    "snapshot": {
+      "failed_calls": 8,
+      "complaint": 0,
+      "tenure_months": 34,
+      "charge_band": 0,
+      "talk_seconds": 2273,
+      "call_count": 52,
+      "sms_count": 348,
+      "distinct_numbers": 19,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00408",
+    "snapshot": {
+      "failed_calls": 11,
+      "complaint": 0,
+      "tenure_months": 34,
+      "charge_band": 2,
+      "talk_seconds": 8935,
+      "call_count": 113,
+      "sms_count": 133,
+      "distinct_numbers": 38,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00419",
+    "snapshot": {
+      "failed_calls": 0,
+      "complaint": 1,
+      "tenure_months": 34,
+      "charge_band": 0,
+      "talk_seconds": 0,
+      "call_count": 0,
+      "sms_count": 0,
+      "distinct_numbers": 0,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00426",
+    "snapshot": {
+      "failed_calls": 0,
+      "complaint": 0,
+      "tenure_months": 31,
+      "charge_band": 0,
+      "talk_seconds": 2660,
+      "call_count": 14,
+      "sms_count": 0,
+      "distinct_numbers": 9,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00460",
+    "snapshot": {
+      "failed_calls": 11,
+      "complaint": 0,
+      "tenure_months": 38,
+      "charge_band": 3,
+      "talk_seconds": 5115,
+      "call_count": 93,
+      "sms_count": 23,
+      "distinct_numbers": 40,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00461",
+    "snapshot": {
+      "failed_calls": 10,
+      "complaint": 0,
+      "tenure_months": 38,
+      "charge_band": 2,
+      "talk_seconds": 6518,
+      "call_count": 105,
+      "sms_count": 28,
+      "distinct_numbers": 27,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00463",
+    "snapshot": {
+      "failed_calls": 29,
+      "complaint": 0,
+      "tenure_months": 38,
+      "charge_band": 5,
+      "talk_seconds": 15740,
+      "call_count": 235,
+      "sms_count": 75,
+      "distinct_numbers": 47,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00466",
+    "snapshot": {
+      "failed_calls": 7,
+      "complaint": 0,
+      "tenure_months": 37,
+      "charge_band": 3,
+      "talk_seconds": 7100,
+      "call_count": 96,
+      "sms_count": 207,
+      "distinct_numbers": 41,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00470",
+    "snapshot": {
+      "failed_calls": 7,
+      "complaint": 0,
+      "tenure_months": 37,
+      "charge_band": 2,
+      "talk_seconds": 8108,
+      "call_count": 137,
+      "sms_count": 405,
+      "distinct_numbers": 58,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00473",
+    "snapshot": {
+      "failed_calls": 27,
+      "complaint": 1,
+      "tenure_months": 33,
+      "charge_band": 0,
+      "talk_seconds": 1555,
+      "call_count": 57,
+      "sms_count": 37,
+      "distinct_numbers": 32,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00474",
+    "snapshot": {
+      "failed_calls": 25,
+      "complaint": 0,
+      "tenure_months": 36,
+      "charge_band": 10,
+      "talk_seconds": 11035,
+      "call_count": 103,
+      "sms_count": 22,
+      "distinct_numbers": 57,
+      "tariff": 2
+    }
+  },
+  {
+    "case_id": "case-00476",
+    "snapshot": {
+      "failed_calls": 5,
+      "complaint": 0,
+      "tenure_months": 34,
+      "charge_band": 2,
+      "talk_seconds": 3440,
+      "call_count": 32,
+      "sms_count": 21,
+      "distinct_numbers": 29,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00481",
+    "snapshot": {
+      "failed_calls": 7,
+      "complaint": 0,
+      "tenure_months": 33,
+      "charge_band": 3,
+      "talk_seconds": 7385,
+      "call_count": 107,
+      "sms_count": 35,
+      "distinct_numbers": 37,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00485",
+    "snapshot": {
+      "failed_calls": 10,
+      "complaint": 0,
+      "tenure_months": 34,
+      "charge_band": 5,
+      "talk_seconds": 7565,
+      "call_count": 126,
+      "sms_count": 292,
+      "distinct_numbers": 48,
+      "tariff": 2
+    }
+  },
+  {
+    "case_id": "case-00490",
+    "snapshot": {
+      "failed_calls": 8,
+      "complaint": 0,
+      "tenure_months": 26,
+      "charge_band": 2,
+      "talk_seconds": 2168,
+      "call_count": 49,
+      "sms_count": 51,
+      "distinct_numbers": 83,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00494",
+    "snapshot": {
+      "failed_calls": 6,
+      "complaint": 0,
+      "tenure_months": 25,
+      "charge_band": 2,
+      "talk_seconds": 3825,
+      "call_count": 71,
+      "sms_count": 29,
+      "distinct_numbers": 38,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00501",
+    "snapshot": {
+      "failed_calls": 4,
+      "complaint": 0,
+      "tenure_months": 38,
+      "charge_band": 0,
+      "talk_seconds": 3770,
+      "call_count": 61,
+      "sms_count": 0,
+      "distinct_numbers": 2,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00502",
+    "snapshot": {
+      "failed_calls": 0,
+      "complaint": 0,
+      "tenure_months": 39,
+      "charge_band": 0,
+      "talk_seconds": 0,
+      "call_count": 0,
+      "sms_count": 0,
+      "distinct_numbers": 0,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00507",
+    "snapshot": {
+      "failed_calls": 0,
+      "complaint": 0,
+      "tenure_months": 38,
+      "charge_band": 0,
+      "talk_seconds": 1760,
+      "call_count": 29,
+      "sms_count": 264,
+      "distinct_numbers": 3,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00508",
+    "snapshot": {
+      "failed_calls": 9,
+      "complaint": 0,
+      "tenure_months": 37,
+      "charge_band": 0,
+      "talk_seconds": 8515,
+      "call_count": 111,
+      "sms_count": 123,
+      "distinct_numbers": 28,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00510",
+    "snapshot": {
+      "failed_calls": 3,
+      "complaint": 0,
+      "tenure_months": 38,
+      "charge_band": 0,
+      "talk_seconds": 3915,
+      "call_count": 73,
+      "sms_count": 0,
+      "distinct_numbers": 10,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00515",
+    "snapshot": {
+      "failed_calls": 5,
+      "complaint": 0,
+      "tenure_months": 37,
+      "charge_band": 0,
+      "talk_seconds": 14885,
+      "call_count": 172,
+      "sms_count": 129,
+      "distinct_numbers": 15,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00529",
+    "snapshot": {
+      "failed_calls": 0,
+      "complaint": 0,
+      "tenure_months": 36,
+      "charge_band": 0,
+      "talk_seconds": 0,
+      "call_count": 0,
+      "sms_count": 0,
+      "distinct_numbers": 0,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00532",
+    "snapshot": {
+      "failed_calls": 0,
+      "complaint": 0,
+      "tenure_months": 36,
+      "charge_band": 0,
+      "talk_seconds": 0,
+      "call_count": 0,
+      "sms_count": 0,
+      "distinct_numbers": 0,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00533",
+    "snapshot": {
+      "failed_calls": 0,
+      "complaint": 0,
+      "tenure_months": 36,
+      "charge_band": 0,
+      "talk_seconds": 0,
+      "call_count": 0,
+      "sms_count": 0,
+      "distinct_numbers": 0,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00541",
+    "snapshot": {
+      "failed_calls": 7,
+      "complaint": 0,
+      "tenure_months": 27,
+      "charge_band": 0,
+      "talk_seconds": 100,
+      "call_count": 15,
+      "sms_count": 0,
+      "distinct_numbers": 3,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00543",
+    "snapshot": {
+      "failed_calls": 6,
+      "complaint": 0,
+      "tenure_months": 25,
+      "charge_band": 0,
+      "talk_seconds": 625,
+      "call_count": 22,
+      "sms_count": 0,
+      "distinct_numbers": 2,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00544",
+    "snapshot": {
+      "failed_calls": 0,
+      "complaint": 0,
+      "tenure_months": 25,
+      "charge_band": 0,
+      "talk_seconds": 2625,
+      "call_count": 51,
+      "sms_count": 0,
+      "distinct_numbers": 8,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00548",
+    "snapshot": {
+      "failed_calls": 4,
+      "complaint": 0,
+      "tenure_months": 16,
+      "charge_band": 1,
+      "talk_seconds": 2253,
+      "call_count": 35,
+      "sms_count": 10,
+      "distinct_numbers": 4,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00556",
+    "snapshot": {
+      "failed_calls": 11,
+      "complaint": 0,
+      "tenure_months": 39,
+      "charge_band": 2,
+      "talk_seconds": 3890,
+      "call_count": 88,
+      "sms_count": 64,
+      "distinct_numbers": 32,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00559",
+    "snapshot": {
+      "failed_calls": 7,
+      "complaint": 0,
+      "tenure_months": 39,
+      "charge_band": 1,
+      "talk_seconds": 13888,
+      "call_count": 175,
+      "sms_count": 32,
+      "distinct_numbers": 48,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00563",
+    "snapshot": {
+      "failed_calls": 25,
+      "complaint": 0,
+      "tenure_months": 39,
+      "charge_band": 4,
+      "talk_seconds": 15255,
+      "call_count": 231,
+      "sms_count": 86,
+      "distinct_numbers": 36,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00565",
+    "snapshot": {
+      "failed_calls": 9,
+      "complaint": 0,
+      "tenure_months": 38,
+      "charge_band": 1,
+      "talk_seconds": 15600,
+      "call_count": 188,
+      "sms_count": 182,
+      "distinct_numbers": 34,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00568",
+    "snapshot": {
+      "failed_calls": 2,
+      "complaint": 0,
+      "tenure_months": 39,
+      "charge_band": 0,
+      "talk_seconds": 825,
+      "call_count": 20,
+      "sms_count": 45,
+      "distinct_numbers": 12,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00571",
+    "snapshot": {
+      "failed_calls": 7,
+      "complaint": 0,
+      "tenure_months": 38,
+      "charge_band": 2,
+      "talk_seconds": 11580,
+      "call_count": 160,
+      "sms_count": 43,
+      "distinct_numbers": 51,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00576",
+    "snapshot": {
+      "failed_calls": 1,
+      "complaint": 0,
+      "tenure_months": 35,
+      "charge_band": 1,
+      "talk_seconds": 2955,
+      "call_count": 28,
+      "sms_count": 32,
+      "distinct_numbers": 18,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00577",
+    "snapshot": {
+      "failed_calls": 9,
+      "complaint": 1,
+      "tenure_months": 36,
+      "charge_band": 0,
+      "talk_seconds": 3105,
+      "call_count": 47,
+      "sms_count": 41,
+      "distinct_numbers": 20,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00586",
+    "snapshot": {
+      "failed_calls": 2,
+      "complaint": 0,
+      "tenure_months": 37,
+      "charge_band": 1,
+      "talk_seconds": 3833,
+      "call_count": 88,
+      "sms_count": 34,
+      "distinct_numbers": 32,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00588",
+    "snapshot": {
+      "failed_calls": 6,
+      "complaint": 0,
+      "tenure_months": 37,
+      "charge_band": 1,
+      "talk_seconds": 2895,
+      "call_count": 59,
+      "sms_count": 207,
+      "distinct_numbers": 27,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00594",
+    "snapshot": {
+      "failed_calls": 2,
+      "complaint": 0,
+      "tenure_months": 26,
+      "charge_band": 1,
+      "talk_seconds": 3340,
+      "call_count": 67,
+      "sms_count": 40,
+      "distinct_numbers": 27,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00608",
+    "snapshot": {
+      "failed_calls": 13,
+      "complaint": 0,
+      "tenure_months": 36,
+      "charge_band": 1,
+      "talk_seconds": 9000,
+      "call_count": 115,
+      "sms_count": 112,
+      "distinct_numbers": 39,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00612",
+    "snapshot": {
+      "failed_calls": 9,
+      "complaint": 0,
+      "tenure_months": 37,
+      "charge_band": 0,
+      "talk_seconds": 2123,
+      "call_count": 48,
+      "sms_count": 0,
+      "distinct_numbers": 13,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00613",
+    "snapshot": {
+      "failed_calls": 25,
+      "complaint": 0,
+      "tenure_months": 37,
+      "charge_band": 2,
+      "talk_seconds": 15025,
+      "call_count": 219,
+      "sms_count": 22,
+      "distinct_numbers": 28,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00619",
+    "snapshot": {
+      "failed_calls": 0,
+      "complaint": 1,
+      "tenure_months": 36,
+      "charge_band": 0,
+      "talk_seconds": 0,
+      "call_count": 0,
+      "sms_count": 0,
+      "distinct_numbers": 0,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00622",
+    "snapshot": {
+      "failed_calls": 8,
+      "complaint": 0,
+      "tenure_months": 36,
+      "charge_band": 0,
+      "talk_seconds": 6603,
+      "call_count": 69,
+      "sms_count": 76,
+      "distinct_numbers": 33,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00629",
+    "snapshot": {
+      "failed_calls": 0,
+      "complaint": 0,
+      "tenure_months": 35,
+      "charge_band": 0,
+      "talk_seconds": 0,
+      "call_count": 0,
+      "sms_count": 0,
+      "distinct_numbers": 0,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00633",
+    "snapshot": {
+      "failed_calls": 0,
+      "complaint": 0,
+      "tenure_months": 35,
+      "charge_band": 0,
+      "talk_seconds": 0,
+      "call_count": 0,
+      "sms_count": 0,
+      "distinct_numbers": 0,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00639",
+    "snapshot": {
+      "failed_calls": 4,
+      "complaint": 0,
+      "tenure_months": 26,
+      "charge_band": 0,
+      "talk_seconds": 1200,
+      "call_count": 30,
+      "sms_count": 161,
+      "distinct_numbers": 7,
+      "tariff": 2
+    }
+  },
+  {
+    "case_id": "case-00642",
+    "snapshot": {
+      "failed_calls": 0,
+      "complaint": 0,
+      "tenure_months": 25,
+      "charge_band": 0,
+      "talk_seconds": 710,
+      "call_count": 4,
+      "sms_count": 0,
+      "distinct_numbers": 1,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00647",
+    "snapshot": {
+      "failed_calls": 12,
+      "complaint": 0,
+      "tenure_months": 14,
+      "charge_band": 0,
+      "talk_seconds": 8818,
+      "call_count": 165,
+      "sms_count": 41,
+      "distinct_numbers": 36,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00653",
+    "snapshot": {
+      "failed_calls": 12,
+      "complaint": 0,
+      "tenure_months": 37,
+      "charge_band": 0,
+      "talk_seconds": 2643,
+      "call_count": 61,
+      "sms_count": 368,
+      "distinct_numbers": 27,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00660",
+    "snapshot": {
+      "failed_calls": 9,
+      "complaint": 0,
+      "tenure_months": 38,
+      "charge_band": 1,
+      "talk_seconds": 4705,
+      "call_count": 84,
+      "sms_count": 11,
+      "distinct_numbers": 28,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00664",
+    "snapshot": {
+      "failed_calls": 6,
+      "complaint": 0,
+      "tenure_months": 38,
+      "charge_band": 1,
+      "talk_seconds": 3285,
+      "call_count": 28,
+      "sms_count": 492,
+      "distinct_numbers": 11,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00665",
+    "snapshot": {
+      "failed_calls": 11,
+      "complaint": 0,
+      "tenure_months": 37,
+      "charge_band": 0,
+      "talk_seconds": 15675,
+      "call_count": 183,
+      "sms_count": 159,
+      "distinct_numbers": 33,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00669",
+    "snapshot": {
+      "failed_calls": 2,
+      "complaint": 0,
+      "tenure_months": 37,
+      "charge_band": 0,
+      "talk_seconds": 190,
+      "call_count": 1,
+      "sms_count": 9,
+      "distinct_numbers": 3,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00675",
+    "snapshot": {
+      "failed_calls": 15,
+      "complaint": 0,
+      "tenure_months": 36,
+      "charge_band": 1,
+      "talk_seconds": 6008,
+      "call_count": 99,
+      "sms_count": 35,
+      "distinct_numbers": 27,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00677",
+    "snapshot": {
+      "failed_calls": 11,
+      "complaint": 1,
+      "tenure_months": 35,
+      "charge_band": 0,
+      "talk_seconds": 3180,
+      "call_count": 42,
+      "sms_count": 18,
+      "distinct_numbers": 19,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00682",
+    "snapshot": {
+      "failed_calls": 2,
+      "complaint": 0,
+      "tenure_months": 36,
+      "charge_band": 0,
+      "talk_seconds": 818,
+      "call_count": 8,
+      "sms_count": 18,
+      "distinct_numbers": 7,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00687",
+    "snapshot": {
+      "failed_calls": 5,
+      "complaint": 0,
+      "tenure_months": 35,
+      "charge_band": 0,
+      "talk_seconds": 1855,
+      "call_count": 45,
+      "sms_count": 47,
+      "distinct_numbers": 23,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00691",
+    "snapshot": {
+      "failed_calls": 13,
+      "complaint": 0,
+      "tenure_months": 27,
+      "charge_band": 0,
+      "talk_seconds": 890,
+      "call_count": 26,
+      "sms_count": 19,
+      "distinct_numbers": 10,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00695",
+    "snapshot": {
+      "failed_calls": 4,
+      "complaint": 0,
+      "tenure_months": 18,
+      "charge_band": 0,
+      "talk_seconds": 1885,
+      "call_count": 27,
+      "sms_count": 37,
+      "distinct_numbers": 17,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00698",
+    "snapshot": {
+      "failed_calls": 10,
+      "complaint": 0,
+      "tenure_months": 16,
+      "charge_band": 3,
+      "talk_seconds": 3042,
+      "call_count": 46,
+      "sms_count": 40,
+      "distinct_numbers": 22,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00705",
+    "snapshot": {
+      "failed_calls": 1,
+      "complaint": 0,
+      "tenure_months": 38,
+      "charge_band": 0,
+      "talk_seconds": 2203,
+      "call_count": 57,
+      "sms_count": 0,
+      "distinct_numbers": 30,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00716",
+    "snapshot": {
+      "failed_calls": 1,
+      "complaint": 0,
+      "tenure_months": 37,
+      "charge_band": 1,
+      "talk_seconds": 6310,
+      "call_count": 85,
+      "sms_count": 177,
+      "distinct_numbers": 23,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00717",
+    "snapshot": {
+      "failed_calls": 0,
+      "complaint": 0,
+      "tenure_months": 37,
+      "charge_band": 0,
+      "talk_seconds": 685,
+      "call_count": 13,
+      "sms_count": 0,
+      "distinct_numbers": 8,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00721",
+    "snapshot": {
+      "failed_calls": 5,
+      "complaint": 0,
+      "tenure_months": 37,
+      "charge_band": 1,
+      "talk_seconds": 11275,
+      "call_count": 153,
+      "sms_count": 2,
+      "distinct_numbers": 44,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00724",
+    "snapshot": {
+      "failed_calls": 19,
+      "complaint": 0,
+      "tenure_months": 36,
+      "charge_band": 8,
+      "talk_seconds": 10245,
+      "call_count": 92,
+      "sms_count": 0,
+      "distinct_numbers": 39,
+      "tariff": 2
+    }
+  },
+  {
+    "case_id": "case-00725",
+    "snapshot": {
+      "failed_calls": 11,
+      "complaint": 0,
+      "tenure_months": 36,
+      "charge_band": 1,
+      "talk_seconds": 5628,
+      "call_count": 97,
+      "sms_count": 17,
+      "distinct_numbers": 21,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00729",
+    "snapshot": {
+      "failed_calls": 0,
+      "complaint": 0,
+      "tenure_months": 36,
+      "charge_band": 0,
+      "talk_seconds": 0,
+      "call_count": 0,
+      "sms_count": 0,
+      "distinct_numbers": 0,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00730",
+    "snapshot": {
+      "failed_calls": 0,
+      "complaint": 0,
+      "tenure_months": 36,
+      "charge_band": 0,
+      "talk_seconds": 1478,
+      "call_count": 24,
+      "sms_count": 0,
+      "distinct_numbers": 3,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00763",
+    "snapshot": {
+      "failed_calls": 23,
+      "complaint": 0,
+      "tenure_months": 33,
+      "charge_band": 2,
+      "talk_seconds": 15140,
+      "call_count": 219,
+      "sms_count": 46,
+      "distinct_numbers": 31,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00776",
+    "snapshot": {
+      "failed_calls": 0,
+      "complaint": 0,
+      "tenure_months": 29,
+      "charge_band": 0,
+      "talk_seconds": 2840,
+      "call_count": 16,
+      "sms_count": 0,
+      "distinct_numbers": 13,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00780",
+    "snapshot": {
+      "failed_calls": 0,
+      "complaint": 0,
+      "tenure_months": 31,
+      "charge_band": 0,
+      "talk_seconds": 1668,
+      "call_count": 19,
+      "sms_count": 0,
+      "distinct_numbers": 5,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00783",
+    "snapshot": {
+      "failed_calls": 0,
+      "complaint": 0,
+      "tenure_months": 31,
+      "charge_band": 0,
+      "talk_seconds": 338,
+      "call_count": 5,
+      "sms_count": 0,
+      "distinct_numbers": 1,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00788",
+    "snapshot": {
+      "failed_calls": 4,
+      "complaint": 0,
+      "tenure_months": 31,
+      "charge_band": 0,
+      "talk_seconds": 2780,
+      "call_count": 47,
+      "sms_count": 167,
+      "distinct_numbers": 22,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00791",
+    "snapshot": {
+      "failed_calls": 9,
+      "complaint": 0,
+      "tenure_months": 22,
+      "charge_band": 0,
+      "talk_seconds": 700,
+      "call_count": 19,
+      "sms_count": 2,
+      "distinct_numbers": 6,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00796",
+    "snapshot": {
+      "failed_calls": 14,
+      "complaint": 0,
+      "tenure_months": 12,
+      "charge_band": 0,
+      "talk_seconds": 6392,
+      "call_count": 135,
+      "sms_count": 77,
+      "distinct_numbers": 41,
+      "tariff": 2
+    }
+  },
+  {
+    "case_id": "case-00797",
+    "snapshot": {
+      "failed_calls": 10,
+      "complaint": 0,
+      "tenure_months": 10,
+      "charge_band": 0,
+      "talk_seconds": 8932,
+      "call_count": 165,
+      "sms_count": 65,
+      "distinct_numbers": 39,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00802",
+    "snapshot": {
+      "failed_calls": 2,
+      "complaint": 0,
+      "tenure_months": 44,
+      "charge_band": 0,
+      "talk_seconds": 318,
+      "call_count": 11,
+      "sms_count": 15,
+      "distinct_numbers": 5,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00804",
+    "snapshot": {
+      "failed_calls": 12,
+      "complaint": 0,
+      "tenure_months": 43,
+      "charge_band": 1,
+      "talk_seconds": 4198,
+      "call_count": 72,
+      "sms_count": 9,
+      "distinct_numbers": 36,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00811",
+    "snapshot": {
+      "failed_calls": 8,
+      "complaint": 0,
+      "tenure_months": 43,
+      "charge_band": 1,
+      "talk_seconds": 5918,
+      "call_count": 101,
+      "sms_count": 15,
+      "distinct_numbers": 13,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00813",
+    "snapshot": {
+      "failed_calls": 27,
+      "complaint": 0,
+      "tenure_months": 43,
+      "charge_band": 4,
+      "talk_seconds": 15140,
+      "call_count": 231,
+      "sms_count": 62,
+      "distinct_numbers": 33,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00815",
+    "snapshot": {
+      "failed_calls": 11,
+      "complaint": 0,
+      "tenure_months": 42,
+      "charge_band": 1,
+      "talk_seconds": 15485,
+      "call_count": 188,
+      "sms_count": 158,
+      "distinct_numbers": 31,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00816",
+    "snapshot": {
+      "failed_calls": 5,
+      "complaint": 0,
+      "tenure_months": 42,
+      "charge_band": 2,
+      "talk_seconds": 6500,
+      "call_count": 92,
+      "sms_count": 194,
+      "distinct_numbers": 27,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00819",
+    "snapshot": {
+      "failed_calls": 0,
+      "complaint": 0,
+      "tenure_months": 42,
+      "charge_band": 0,
+      "talk_seconds": 0,
+      "call_count": 0,
+      "sms_count": 8,
+      "distinct_numbers": 0,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00821",
+    "snapshot": {
+      "failed_calls": 9,
+      "complaint": 0,
+      "tenure_months": 42,
+      "charge_band": 2,
+      "talk_seconds": 11465,
+      "call_count": 160,
+      "sms_count": 19,
+      "distinct_numbers": 48,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00828",
+    "snapshot": {
+      "failed_calls": 11,
+      "complaint": 1,
+      "tenure_months": 41,
+      "charge_band": 0,
+      "talk_seconds": 2268,
+      "call_count": 50,
+      "sms_count": 42,
+      "distinct_numbers": 32,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00829",
+    "snapshot": {
+      "failed_calls": 2,
+      "complaint": 0,
+      "tenure_months": 41,
+      "charge_band": 0,
+      "talk_seconds": 133,
+      "call_count": 8,
+      "sms_count": 8,
+      "distinct_numbers": 3,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00831",
+    "snapshot": {
+      "failed_calls": 5,
+      "complaint": 0,
+      "tenure_months": 38,
+      "charge_band": 2,
+      "talk_seconds": 6785,
+      "call_count": 103,
+      "sms_count": 22,
+      "distinct_numbers": 23,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00833",
+    "snapshot": {
+      "failed_calls": 2,
+      "complaint": 0,
+      "tenure_months": 41,
+      "charge_band": 2,
+      "talk_seconds": 338,
+      "call_count": 10,
+      "sms_count": 12,
+      "distinct_numbers": 3,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00836",
+    "snapshot": {
+      "failed_calls": 4,
+      "complaint": 0,
+      "tenure_months": 41,
+      "charge_band": 1,
+      "talk_seconds": 3718,
+      "call_count": 88,
+      "sms_count": 10,
+      "distinct_numbers": 29,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00837",
+    "snapshot": {
+      "failed_calls": 5,
+      "complaint": 0,
+      "tenure_months": 40,
+      "charge_band": 0,
+      "talk_seconds": 1665,
+      "call_count": 50,
+      "sms_count": 46,
+      "distinct_numbers": 21,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00841",
+    "snapshot": {
+      "failed_calls": 13,
+      "complaint": 0,
+      "tenure_months": 32,
+      "charge_band": 0,
+      "talk_seconds": 700,
+      "call_count": 31,
+      "sms_count": 18,
+      "distinct_numbers": 8,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00853",
+    "snapshot": {
+      "failed_calls": 16,
+      "complaint": 0,
+      "tenure_months": 38,
+      "charge_band": 1,
+      "talk_seconds": 3163,
+      "call_count": 71,
+      "sms_count": 367,
+      "distinct_numbers": 24,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00861",
+    "snapshot": {
+      "failed_calls": 12,
+      "complaint": 0,
+      "tenure_months": 39,
+      "charge_band": 1,
+      "talk_seconds": 6628,
+      "call_count": 106,
+      "sms_count": 15,
+      "distinct_numbers": 12,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00862",
+    "snapshot": {
+      "failed_calls": 15,
+      "complaint": 0,
+      "tenure_months": 39,
+      "charge_band": 0,
+      "talk_seconds": 2948,
+      "call_count": 65,
+      "sms_count": 16,
+      "distinct_numbers": 17,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00867",
+    "snapshot": {
+      "failed_calls": 6,
+      "complaint": 0,
+      "tenure_months": 38,
+      "charge_band": 0,
+      "talk_seconds": 1585,
+      "call_count": 25,
+      "sms_count": 8,
+      "distinct_numbers": 11,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00882",
+    "snapshot": {
+      "failed_calls": 6,
+      "complaint": 1,
+      "tenure_months": 37,
+      "charge_band": 0,
+      "talk_seconds": 1338,
+      "call_count": 18,
+      "sms_count": 17,
+      "distinct_numbers": 4,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00891",
+    "snapshot": {
+      "failed_calls": 17,
+      "complaint": 0,
+      "tenure_months": 28,
+      "charge_band": 0,
+      "talk_seconds": 1410,
+      "call_count": 36,
+      "sms_count": 18,
+      "distinct_numbers": 7,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00893",
+    "snapshot": {
+      "failed_calls": 16,
+      "complaint": 0,
+      "tenure_months": 26,
+      "charge_band": 1,
+      "talk_seconds": 1935,
+      "call_count": 43,
+      "sms_count": 27,
+      "distinct_numbers": 13,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00906",
+    "snapshot": {
+      "failed_calls": 5,
+      "complaint": 0,
+      "tenure_months": 37,
+      "charge_band": 0,
+      "talk_seconds": 3065,
+      "call_count": 71,
+      "sms_count": 7,
+      "distinct_numbers": 28,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00919",
+    "snapshot": {
+      "failed_calls": 0,
+      "complaint": 0,
+      "tenure_months": 36,
+      "charge_band": 0,
+      "talk_seconds": 0,
+      "call_count": 0,
+      "sms_count": 0,
+      "distinct_numbers": 0,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00920",
+    "snapshot": {
+      "failed_calls": 0,
+      "complaint": 0,
+      "tenure_months": 36,
+      "charge_band": 0,
+      "talk_seconds": 6798,
+      "call_count": 116,
+      "sms_count": 359,
+      "distinct_numbers": 43,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00929",
+    "snapshot": {
+      "failed_calls": 0,
+      "complaint": 0,
+      "tenure_months": 35,
+      "charge_band": 0,
+      "talk_seconds": 0,
+      "call_count": 0,
+      "sms_count": 0,
+      "distinct_numbers": 0,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00932",
+    "snapshot": {
+      "failed_calls": 0,
+      "complaint": 0,
+      "tenure_months": 35,
+      "charge_band": 0,
+      "talk_seconds": 0,
+      "call_count": 0,
+      "sms_count": 0,
+      "distinct_numbers": 0,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00933",
+    "snapshot": {
+      "failed_calls": 0,
+      "complaint": 0,
+      "tenure_months": 35,
+      "charge_band": 0,
+      "talk_seconds": 0,
+      "call_count": 0,
+      "sms_count": 0,
+      "distinct_numbers": 0,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00951",
+    "snapshot": {
+      "failed_calls": 8,
+      "complaint": 0,
+      "tenure_months": 38,
+      "charge_band": 0,
+      "talk_seconds": 4370,
+      "call_count": 71,
+      "sms_count": 5,
+      "distinct_numbers": 17,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00953",
+    "snapshot": {
+      "failed_calls": 10,
+      "complaint": 0,
+      "tenure_months": 37,
+      "charge_band": 0,
+      "talk_seconds": 2453,
+      "call_count": 60,
+      "sms_count": 359,
+      "distinct_numbers": 24,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00960",
+    "snapshot": {
+      "failed_calls": 7,
+      "complaint": 0,
+      "tenure_months": 38,
+      "charge_band": 1,
+      "talk_seconds": 4515,
+      "call_count": 83,
+      "sms_count": 2,
+      "distinct_numbers": 25,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00965",
+    "snapshot": {
+      "failed_calls": 9,
+      "complaint": 0,
+      "tenure_months": 37,
+      "charge_band": 0,
+      "talk_seconds": 15485,
+      "call_count": 182,
+      "sms_count": 150,
+      "distinct_numbers": 30,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00970",
+    "snapshot": {
+      "failed_calls": 3,
+      "complaint": 0,
+      "tenure_months": 37,
+      "charge_band": 0,
+      "talk_seconds": 7508,
+      "call_count": 127,
+      "sms_count": 384,
+      "distinct_numbers": 43,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00972",
+    "snapshot": {
+      "failed_calls": 8,
+      "complaint": 0,
+      "tenure_months": 37,
+      "charge_band": 1,
+      "talk_seconds": 6718,
+      "call_count": 75,
+      "sms_count": 108,
+      "distinct_numbers": 37,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00975",
+    "snapshot": {
+      "failed_calls": 13,
+      "complaint": 0,
+      "tenure_months": 36,
+      "charge_band": 1,
+      "talk_seconds": 5818,
+      "call_count": 98,
+      "sms_count": 26,
+      "distinct_numbers": 24,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00977",
+    "snapshot": {
+      "failed_calls": 9,
+      "complaint": 1,
+      "tenure_months": 35,
+      "charge_band": 0,
+      "talk_seconds": 2990,
+      "call_count": 41,
+      "sms_count": 9,
+      "distinct_numbers": 16,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-00986",
+    "snapshot": {
+      "failed_calls": 2,
+      "complaint": 0,
+      "tenure_months": 36,
+      "charge_band": 0,
+      "talk_seconds": 3718,
+      "call_count": 82,
+      "sms_count": 2,
+      "distinct_numbers": 28,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-01000",
+    "snapshot": {
+      "failed_calls": 3,
+      "complaint": 0,
+      "tenure_months": 9,
+      "charge_band": 1,
+      "talk_seconds": 1487,
+      "call_count": 19,
+      "sms_count": 0,
+      "distinct_numbers": 7,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-01001",
+    "snapshot": {
+      "failed_calls": 8,
+      "complaint": 0,
+      "tenure_months": 38,
+      "charge_band": 0,
+      "talk_seconds": 4370,
+      "call_count": 71,
+      "sms_count": 5,
+      "distinct_numbers": 17,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-01003",
+    "snapshot": {
+      "failed_calls": 10,
+      "complaint": 0,
+      "tenure_months": 37,
+      "charge_band": 0,
+      "talk_seconds": 2453,
+      "call_count": 60,
+      "sms_count": 359,
+      "distinct_numbers": 24,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-01010",
+    "snapshot": {
+      "failed_calls": 7,
+      "complaint": 0,
+      "tenure_months": 38,
+      "charge_band": 1,
+      "talk_seconds": 4515,
+      "call_count": 83,
+      "sms_count": 2,
+      "distinct_numbers": 25,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-01015",
+    "snapshot": {
+      "failed_calls": 9,
+      "complaint": 0,
+      "tenure_months": 37,
+      "charge_band": 0,
+      "talk_seconds": 15485,
+      "call_count": 182,
+      "sms_count": 150,
+      "distinct_numbers": 30,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-01020",
+    "snapshot": {
+      "failed_calls": 3,
+      "complaint": 0,
+      "tenure_months": 37,
+      "charge_band": 0,
+      "talk_seconds": 7508,
+      "call_count": 127,
+      "sms_count": 384,
+      "distinct_numbers": 43,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-01022",
+    "snapshot": {
+      "failed_calls": 8,
+      "complaint": 0,
+      "tenure_months": 37,
+      "charge_band": 1,
+      "talk_seconds": 6718,
+      "call_count": 75,
+      "sms_count": 108,
+      "distinct_numbers": 37,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-01023",
+    "snapshot": {
+      "failed_calls": 23,
+      "complaint": 1,
+      "tenure_months": 33,
+      "charge_band": 0,
+      "talk_seconds": 955,
+      "call_count": 47,
+      "sms_count": 16,
+      "distinct_numbers": 17,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-01036",
+    "snapshot": {
+      "failed_calls": 2,
+      "complaint": 0,
+      "tenure_months": 36,
+      "charge_band": 0,
+      "talk_seconds": 3718,
+      "call_count": 82,
+      "sms_count": 2,
+      "distinct_numbers": 28,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-01062",
+    "snapshot": {
+      "failed_calls": 4,
+      "complaint": 0,
+      "tenure_months": 36,
+      "charge_band": 0,
+      "talk_seconds": 1933,
+      "call_count": 48,
+      "sms_count": 1,
+      "distinct_numbers": 15,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-01069",
+    "snapshot": {
+      "failed_calls": 0,
+      "complaint": 0,
+      "tenure_months": 35,
+      "charge_band": 0,
+      "talk_seconds": 0,
+      "call_count": 0,
+      "sms_count": 0,
+      "distinct_numbers": 0,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-01070",
+    "snapshot": {
+      "failed_calls": 0,
+      "complaint": 0,
+      "tenure_months": 35,
+      "charge_band": 0,
+      "talk_seconds": 7203,
+      "call_count": 121,
+      "sms_count": 377,
+      "distinct_numbers": 41,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-01079",
+    "snapshot": {
+      "failed_calls": 0,
+      "complaint": 1,
+      "tenure_months": 34,
+      "charge_band": 0,
+      "talk_seconds": 0,
+      "call_count": 0,
+      "sms_count": 0,
+      "distinct_numbers": 0,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-01086",
+    "snapshot": {
+      "failed_calls": 0,
+      "complaint": 0,
+      "tenure_months": 34,
+      "charge_band": 0,
+      "talk_seconds": 3413,
+      "call_count": 76,
+      "sms_count": 0,
+      "distinct_numbers": 26,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-01090",
+    "snapshot": {
+      "failed_calls": 0,
+      "complaint": 0,
+      "tenure_months": 24,
+      "charge_band": 0,
+      "talk_seconds": 1263,
+      "call_count": 33,
+      "sms_count": 23,
+      "distinct_numbers": 66,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-01092",
+    "snapshot": {
+      "failed_calls": 0,
+      "complaint": 0,
+      "tenure_months": 24,
+      "charge_band": 0,
+      "talk_seconds": 520,
+      "call_count": 4,
+      "sms_count": 14,
+      "distinct_numbers": 1,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-01093",
+    "snapshot": {
+      "failed_calls": 5,
+      "complaint": 0,
+      "tenure_months": 23,
+      "charge_band": 0,
+      "talk_seconds": 920,
+      "call_count": 26,
+      "sms_count": 12,
+      "distinct_numbers": 11,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-01094",
+    "snapshot": {
+      "failed_calls": 0,
+      "complaint": 0,
+      "tenure_months": 23,
+      "charge_band": 0,
+      "talk_seconds": 2920,
+      "call_count": 55,
+      "sms_count": 1,
+      "distinct_numbers": 21,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-01095",
+    "snapshot": {
+      "failed_calls": 0,
+      "complaint": 0,
+      "tenure_months": 16,
+      "charge_band": 0,
+      "talk_seconds": 1390,
+      "call_count": 20,
+      "sms_count": 21,
+      "distinct_numbers": 12,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-01106",
+    "snapshot": {
+      "failed_calls": 9,
+      "complaint": 0,
+      "tenure_months": 38,
+      "charge_band": 1,
+      "talk_seconds": 3530,
+      "call_count": 79,
+      "sms_count": 30,
+      "distinct_numbers": 28,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-01107",
+    "snapshot": {
+      "failed_calls": 2,
+      "complaint": 0,
+      "tenure_months": 38,
+      "charge_band": 0,
+      "talk_seconds": 2115,
+      "call_count": 36,
+      "sms_count": 283,
+      "distinct_numbers": 18,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-01118",
+    "snapshot": {
+      "failed_calls": 0,
+      "complaint": 0,
+      "tenure_months": 38,
+      "charge_band": 0,
+      "talk_seconds": 465,
+      "call_count": 11,
+      "sms_count": 11,
+      "distinct_numbers": 8,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-01122",
+    "snapshot": {
+      "failed_calls": 6,
+      "complaint": 0,
+      "tenure_months": 37,
+      "charge_band": 1,
+      "talk_seconds": 6473,
+      "call_count": 72,
+      "sms_count": 106,
+      "distinct_numbers": 37,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-01124",
+    "snapshot": {
+      "failed_calls": 19,
+      "complaint": 0,
+      "tenure_months": 36,
+      "charge_band": 8,
+      "talk_seconds": 10190,
+      "call_count": 90,
+      "sms_count": 0,
+      "distinct_numbers": 42,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-01129",
+    "snapshot": {
+      "failed_calls": 0,
+      "complaint": 0,
+      "tenure_months": 36,
+      "charge_band": 0,
+      "talk_seconds": 0,
+      "call_count": 0,
+      "sms_count": 0,
+      "distinct_numbers": 0,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-01132",
+    "snapshot": {
+      "failed_calls": 0,
+      "complaint": 0,
+      "tenure_months": 36,
+      "charge_band": 0,
+      "talk_seconds": 383,
+      "call_count": 4,
+      "sms_count": 7,
+      "distinct_numbers": 4,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-01134",
+    "snapshot": {
+      "failed_calls": 23,
+      "complaint": 0,
+      "tenure_months": 31,
+      "charge_band": 3,
+      "talk_seconds": 15830,
+      "call_count": 235,
+      "sms_count": 0,
+      "distinct_numbers": 80,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-01137",
+    "snapshot": {
+      "failed_calls": 1,
+      "complaint": 0,
+      "tenure_months": 35,
+      "charge_band": 0,
+      "talk_seconds": 1420,
+      "call_count": 41,
+      "sms_count": 36,
+      "distinct_numbers": 20,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-01138",
+    "snapshot": {
+      "failed_calls": 4,
+      "complaint": 0,
+      "tenure_months": 36,
+      "charge_band": 0,
+      "talk_seconds": 2535,
+      "call_count": 50,
+      "sms_count": 173,
+      "distinct_numbers": 23,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-01143",
+    "snapshot": {
+      "failed_calls": 8,
+      "complaint": 0,
+      "tenure_months": 25,
+      "charge_band": 0,
+      "talk_seconds": 980,
+      "call_count": 29,
+      "sms_count": 17,
+      "distinct_numbers": 13,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-01151",
+    "snapshot": {
+      "failed_calls": 0,
+      "complaint": 0,
+      "tenure_months": 34,
+      "charge_band": 0,
+      "talk_seconds": 4005,
+      "call_count": 62,
+      "sms_count": 0,
+      "distinct_numbers": 13,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-01152",
+    "snapshot": {
+      "failed_calls": 0,
+      "complaint": 0,
+      "tenure_months": 35,
+      "charge_band": 0,
+      "talk_seconds": 0,
+      "call_count": 0,
+      "sms_count": 0,
+      "distinct_numbers": 0,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-01153",
+    "snapshot": {
+      "failed_calls": 2,
+      "complaint": 0,
+      "tenure_months": 33,
+      "charge_band": 0,
+      "talk_seconds": 2088,
+      "call_count": 51,
+      "sms_count": 347,
+      "distinct_numbers": 20,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-01156",
+    "snapshot": {
+      "failed_calls": 3,
+      "complaint": 0,
+      "tenure_months": 34,
+      "charge_band": 0,
+      "talk_seconds": 3410,
+      "call_count": 73,
+      "sms_count": 20,
+      "distinct_numbers": 24,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-01163",
+    "snapshot": {
+      "failed_calls": 17,
+      "complaint": 0,
+      "tenure_months": 34,
+      "charge_band": 1,
+      "talk_seconds": 14775,
+      "call_count": 216,
+      "sms_count": 42,
+      "distinct_numbers": 28,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-01170",
+    "snapshot": {
+      "failed_calls": 0,
+      "complaint": 0,
+      "tenure_months": 33,
+      "charge_band": 0,
+      "talk_seconds": 7143,
+      "call_count": 118,
+      "sms_count": 372,
+      "distinct_numbers": 39,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-01172",
+    "snapshot": {
+      "failed_calls": 0,
+      "complaint": 0,
+      "tenure_months": 33,
+      "charge_band": 0,
+      "talk_seconds": 6353,
+      "call_count": 66,
+      "sms_count": 96,
+      "distinct_numbers": 33,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-01178",
+    "snapshot": {
+      "failed_calls": 1,
+      "complaint": 0,
+      "tenure_months": 32,
+      "charge_band": 0,
+      "talk_seconds": 1903,
+      "call_count": 35,
+      "sms_count": 22,
+      "distinct_numbers": 27,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-01179",
+    "snapshot": {
+      "failed_calls": 0,
+      "complaint": 1,
+      "tenure_months": 32,
+      "charge_band": 0,
+      "talk_seconds": 0,
+      "call_count": 0,
+      "sms_count": 0,
+      "distinct_numbers": 0,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-01188",
+    "snapshot": {
+      "failed_calls": 0,
+      "complaint": 0,
+      "tenure_months": 32,
+      "charge_band": 0,
+      "talk_seconds": 2415,
+      "call_count": 44,
+      "sms_count": 163,
+      "distinct_numbers": 19,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-01192",
+    "snapshot": {
+      "failed_calls": 0,
+      "complaint": 0,
+      "tenure_months": 22,
+      "charge_band": 0,
+      "talk_seconds": 0,
+      "call_count": 0,
+      "sms_count": 9,
+      "distinct_numbers": 0,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-01195",
+    "snapshot": {
+      "failed_calls": 0,
+      "complaint": 0,
+      "tenure_months": 14,
+      "charge_band": 0,
+      "talk_seconds": 1330,
+      "call_count": 17,
+      "sms_count": 16,
+      "distinct_numbers": 10,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-01200",
+    "snapshot": {
+      "failed_calls": 0,
+      "complaint": 1,
+      "tenure_months": 5,
+      "charge_band": 0,
+      "talk_seconds": 1123,
+      "call_count": 10,
+      "sms_count": 0,
+      "distinct_numbers": 3,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-01205",
+    "snapshot": {
+      "failed_calls": 0,
+      "complaint": 0,
+      "tenure_months": 40,
+      "charge_band": 0,
+      "talk_seconds": 2168,
+      "call_count": 54,
+      "sms_count": 5,
+      "distinct_numbers": 35,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-01206",
+    "snapshot": {
+      "failed_calls": 7,
+      "complaint": 0,
+      "tenure_months": 40,
+      "charge_band": 1,
+      "talk_seconds": 3550,
+      "call_count": 78,
+      "sms_count": 35,
+      "distinct_numbers": 30,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-01213",
+    "snapshot": {
+      "failed_calls": 21,
+      "complaint": 0,
+      "tenure_months": 40,
+      "charge_band": 3,
+      "talk_seconds": 14915,
+      "call_count": 221,
+      "sms_count": 57,
+      "distinct_numbers": 34,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-01221",
+    "snapshot": {
+      "failed_calls": 3,
+      "complaint": 0,
+      "tenure_months": 39,
+      "charge_band": 1,
+      "talk_seconds": 11240,
+      "call_count": 150,
+      "sms_count": 14,
+      "distinct_numbers": 49,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-01224",
+    "snapshot": {
+      "failed_calls": 17,
+      "complaint": 0,
+      "tenure_months": 38,
+      "charge_band": 8,
+      "talk_seconds": 10210,
+      "call_count": 89,
+      "sms_count": 4,
+      "distinct_numbers": 44,
+      "tariff": 2
+    }
+  },
+  {
+    "case_id": "case-01227",
+    "snapshot": {
+      "failed_calls": 5,
+      "complaint": 1,
+      "tenure_months": 37,
+      "charge_band": 0,
+      "talk_seconds": 2765,
+      "call_count": 37,
+      "sms_count": 12,
+      "distinct_numbers": 18,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-01235",
+    "snapshot": {
+      "failed_calls": 2,
+      "complaint": 0,
+      "tenure_months": 36,
+      "charge_band": 3,
+      "talk_seconds": 6740,
+      "call_count": 112,
+      "sms_count": 274,
+      "distinct_numbers": 35,
+      "tariff": 2
+    }
+  },
+  {
+    "case_id": "case-01236",
+    "snapshot": {
+      "failed_calls": 0,
+      "complaint": 0,
+      "tenure_months": 38,
+      "charge_band": 0,
+      "talk_seconds": 3493,
+      "call_count": 78,
+      "sms_count": 5,
+      "distinct_numbers": 30,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-01253",
+    "snapshot": {
+      "failed_calls": 4,
+      "complaint": 0,
+      "tenure_months": 31,
+      "charge_band": 0,
+      "talk_seconds": 2068,
+      "call_count": 52,
+      "sms_count": 342,
+      "distinct_numbers": 18,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-01263",
+    "snapshot": {
+      "failed_calls": 19,
+      "complaint": 0,
+      "tenure_months": 32,
+      "charge_band": 1,
+      "talk_seconds": 14755,
+      "call_count": 217,
+      "sms_count": 37,
+      "distinct_numbers": 26,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-01277",
+    "snapshot": {
+      "failed_calls": 3,
+      "complaint": 1,
+      "tenure_months": 29,
+      "charge_band": 0,
+      "talk_seconds": 2605,
+      "call_count": 33,
+      "sms_count": 0,
+      "distinct_numbers": 10,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-01280",
+    "snapshot": {
+      "failed_calls": 0,
+      "complaint": 0,
+      "tenure_months": 30,
+      "charge_band": 0,
+      "talk_seconds": 1283,
+      "call_count": 17,
+      "sms_count": 0,
+      "distinct_numbers": 5,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-01285",
+    "snapshot": {
+      "failed_calls": 0,
+      "complaint": 0,
+      "tenure_months": 28,
+      "charge_band": 1,
+      "talk_seconds": 6580,
+      "call_count": 108,
+      "sms_count": 254,
+      "distinct_numbers": 27,
+      "tariff": 2
+    }
+  },
+  {
+    "case_id": "case-01288",
+    "snapshot": {
+      "failed_calls": 0,
+      "complaint": 0,
+      "tenure_months": 30,
+      "charge_band": 0,
+      "talk_seconds": 2395,
+      "call_count": 45,
+      "sms_count": 158,
+      "distinct_numbers": 17,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-01289",
+    "snapshot": {
+      "failed_calls": 0,
+      "complaint": 0,
+      "tenure_months": 21,
+      "charge_band": 0,
+      "talk_seconds": 930,
+      "call_count": 28,
+      "sms_count": 176,
+      "distinct_numbers": 5,
+      "tariff": 2
+    }
+  },
+  {
+    "case_id": "case-01294",
+    "snapshot": {
+      "failed_calls": 0,
+      "complaint": 0,
+      "tenure_months": 19,
+      "charge_band": 0,
+      "talk_seconds": 2840,
+      "call_count": 53,
+      "sms_count": 0,
+      "distinct_numbers": 17,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-01299",
+    "snapshot": {
+      "failed_calls": 0,
+      "complaint": 0,
+      "tenure_months": 3,
+      "charge_band": 0,
+      "talk_seconds": 4005,
+      "call_count": 32,
+      "sms_count": 198,
+      "distinct_numbers": 4,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-01303",
+    "snapshot": {
+      "failed_calls": 10,
+      "complaint": 0,
+      "tenure_months": 41,
+      "charge_band": 0,
+      "talk_seconds": 2408,
+      "call_count": 64,
+      "sms_count": 367,
+      "distinct_numbers": 28,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-01315",
+    "snapshot": {
+      "failed_calls": 9,
+      "complaint": 0,
+      "tenure_months": 41,
+      "charge_band": 0,
+      "talk_seconds": 15440,
+      "call_count": 186,
+      "sms_count": 158,
+      "distinct_numbers": 34,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-01318",
+    "snapshot": {
+      "failed_calls": 2,
+      "complaint": 0,
+      "tenure_months": 42,
+      "charge_band": 0,
+      "talk_seconds": 665,
+      "call_count": 18,
+      "sms_count": 21,
+      "distinct_numbers": 12,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-01319",
+    "snapshot": {
+      "failed_calls": 0,
+      "complaint": 0,
+      "tenure_months": 41,
+      "charge_band": 0,
+      "talk_seconds": 0,
+      "call_count": 0,
+      "sms_count": 8,
+      "distinct_numbers": 0,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-01321",
+    "snapshot": {
+      "failed_calls": 7,
+      "complaint": 0,
+      "tenure_months": 41,
+      "charge_band": 1,
+      "talk_seconds": 11420,
+      "call_count": 158,
+      "sms_count": 19,
+      "distinct_numbers": 51,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-01322",
+    "snapshot": {
+      "failed_calls": 8,
+      "complaint": 0,
+      "tenure_months": 41,
+      "charge_band": 1,
+      "talk_seconds": 6673,
+      "call_count": 79,
+      "sms_count": 116,
+      "distinct_numbers": 41,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-01324",
+    "snapshot": {
+      "failed_calls": 21,
+      "complaint": 1,
+      "tenure_months": 40,
+      "charge_band": 8,
+      "talk_seconds": 10390,
+      "call_count": 97,
+      "sms_count": 9,
+      "distinct_numbers": 46,
+      "tariff": 2
+    }
+  },
+  {
+    "case_id": "case-01325",
+    "snapshot": {
+      "failed_calls": 13,
+      "complaint": 0,
+      "tenure_months": 40,
+      "charge_band": 1,
+      "talk_seconds": 5773,
+      "call_count": 102,
+      "sms_count": 34,
+      "distinct_numbers": 28,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-01341",
+    "snapshot": {
+      "failed_calls": 11,
+      "complaint": 0,
+      "tenure_months": 31,
+      "charge_band": 0,
+      "talk_seconds": 655,
+      "call_count": 29,
+      "sms_count": 18,
+      "distinct_numbers": 11,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-01342",
+    "snapshot": {
+      "failed_calls": 0,
+      "complaint": 0,
+      "tenure_months": 30,
+      "charge_band": 0,
+      "talk_seconds": 780,
+      "call_count": 14,
+      "sms_count": 29,
+      "distinct_numbers": 7,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-01343",
+    "snapshot": {
+      "failed_calls": 10,
+      "complaint": 0,
+      "tenure_months": 29,
+      "charge_band": 0,
+      "talk_seconds": 1180,
+      "call_count": 36,
+      "sms_count": 27,
+      "distinct_numbers": 17,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-01344",
+    "snapshot": {
+      "failed_calls": 2,
+      "complaint": 0,
+      "tenure_months": 29,
+      "charge_band": 0,
+      "talk_seconds": 3180,
+      "call_count": 65,
+      "sms_count": 16,
+      "distinct_numbers": 27,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-01358",
+    "snapshot": {
+      "failed_calls": 3,
+      "complaint": 0,
+      "tenure_months": 29,
+      "charge_band": 0,
+      "talk_seconds": 8550,
+      "call_count": 105,
+      "sms_count": 122,
+      "distinct_numbers": 35,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-01360",
+    "snapshot": {
+      "failed_calls": 0,
+      "complaint": 0,
+      "tenure_months": 30,
+      "charge_band": 0,
+      "talk_seconds": 3950,
+      "call_count": 67,
+      "sms_count": 0,
+      "distinct_numbers": 17,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-01362",
+    "snapshot": {
+      "failed_calls": 0,
+      "complaint": 0,
+      "tenure_months": 30,
+      "charge_band": 0,
+      "talk_seconds": 1673,
+      "call_count": 38,
+      "sms_count": 0,
+      "distinct_numbers": 9,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-01363",
+    "snapshot": {
+      "failed_calls": 15,
+      "complaint": 0,
+      "tenure_months": 30,
+      "charge_band": 1,
+      "talk_seconds": 14575,
+      "call_count": 209,
+      "sms_count": 32,
+      "distinct_numbers": 24,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-01366",
+    "snapshot": {
+      "failed_calls": 0,
+      "complaint": 0,
+      "tenure_months": 29,
+      "charge_band": 0,
+      "talk_seconds": 5935,
+      "call_count": 70,
+      "sms_count": 164,
+      "distinct_numbers": 18,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-01371",
+    "snapshot": {
+      "failed_calls": 0,
+      "complaint": 0,
+      "tenure_months": 29,
+      "charge_band": 0,
+      "talk_seconds": 10900,
+      "call_count": 138,
+      "sms_count": 0,
+      "distinct_numbers": 39,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-01377",
+    "snapshot": {
+      "failed_calls": 0,
+      "complaint": 1,
+      "tenure_months": 27,
+      "charge_band": 0,
+      "talk_seconds": 2425,
+      "call_count": 25,
+      "sms_count": 0,
+      "distinct_numbers": 8,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-01378",
+    "snapshot": {
+      "failed_calls": 0,
+      "complaint": 1,
+      "tenure_months": 28,
+      "charge_band": 0,
+      "talk_seconds": 1703,
+      "call_count": 28,
+      "sms_count": 12,
+      "distinct_numbers": 23,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-01383",
+    "snapshot": {
+      "failed_calls": 0,
+      "complaint": 1,
+      "tenure_months": 28,
+      "charge_band": 0,
+      "talk_seconds": 0,
+      "call_count": 0,
+      "sms_count": 0,
+      "distinct_numbers": 0,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-01386",
+    "snapshot": {
+      "failed_calls": 0,
+      "complaint": 0,
+      "tenure_months": 28,
+      "charge_band": 0,
+      "talk_seconds": 3153,
+      "call_count": 66,
+      "sms_count": 0,
+      "distinct_numbers": 20,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-01405",
+    "snapshot": {
+      "failed_calls": 0,
+      "complaint": 0,
+      "tenure_months": 39,
+      "charge_band": 0,
+      "talk_seconds": 2268,
+      "call_count": 60,
+      "sms_count": 6,
+      "distinct_numbers": 36,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-01422",
+    "snapshot": {
+      "failed_calls": 5,
+      "complaint": 0,
+      "tenure_months": 38,
+      "charge_band": 0,
+      "talk_seconds": 6593,
+      "call_count": 77,
+      "sms_count": 112,
+      "distinct_numbers": 40,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-01423",
+    "snapshot": {
+      "failed_calls": 20,
+      "complaint": 1,
+      "tenure_months": 34,
+      "charge_band": 0,
+      "talk_seconds": 830,
+      "call_count": 49,
+      "sms_count": 20,
+      "distinct_numbers": 20,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-01434",
+    "snapshot": {
+      "failed_calls": 22,
+      "complaint": 0,
+      "tenure_months": 32,
+      "charge_band": 2,
+      "talk_seconds": 15950,
+      "call_count": 240,
+      "sms_count": 4,
+      "distinct_numbers": 83,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-01442",
+    "snapshot": {
+      "failed_calls": 0,
+      "complaint": 0,
+      "tenure_months": 27,
+      "charge_band": 0,
+      "talk_seconds": 700,
+      "call_count": 12,
+      "sms_count": 25,
+      "distinct_numbers": 6,
+      "tariff": 1
+    }
+  },
+  {
+    "case_id": "case-01454",
+    "snapshot": {
+      "failed_calls": 3,
+      "complaint": 0,
+      "tenure_months": 33,
+      "charge_band": 0,
+      "talk_seconds": 3713,
+      "call_count": 52,
+      "sms_count": 0,
+      "distinct_numbers": 28,
+      "tariff": 1
+    }
+  }
+]

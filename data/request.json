@@ -1,0 +1,14 @@
+{
+  "case_id": "case-00001",
+  "snapshot": {
+    "failed_calls": 8,
+    "complaint": 0,
+    "tenure_months": 38,
+    "charge_band": 0,
+    "talk_seconds": 4370,
+    "call_count": 71,
+    "sms_count": 5,
+    "distinct_numbers": 17,
+    "tariff": 1
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "rows": 637,
+  "ks_checks": [
+    {
+      "field": "tenure_months",
+      "distance": 0.05327614364123984,
+      "pvalue": 0.12823699221373203,
+      "holm_reject": false,
+      "investigate": false
+    },
+    {
+      "field": "call_count",
+      "distance": 0.045748979092411934,
+      "pvalue": 0.26195291489420247,
+      "holm_reject": false,
+      "investigate": false
+    },
+    {
+      "field": "sms_count",
+      "distance": 0.037045669071119836,
+      "pvalue": 0.5157821511355659,
+      "holm_reject": false,
+      "investigate": false
+    },
+    {
+      "field": "failed_calls",
+      "distance": 0.03666194432744957,
+      "pvalue": 0.5291890563964877,
+      "holm_reject": false,
+      "investigate": false
+    },
+    {
+      "field": "charge_band",
+      "distance": 0.027456712352940227,
+      "pvalue": 0.8530603396528242,
+      "holm_reject": false,
+      "investigate": false
+    },
+    {
+      "field": "talk_seconds",
+      "distance": 0.026538603042163156,
+      "pvalue": 0.8794070381388612,
+      "holm_reject": false,
+      "investigate": false
+    },
+    {
+      "field": "distinct_numbers",
+      "distance": 0.02269719373188539,
+      "pvalue": 0.9610518332834945,
+      "holm_reject": false,
+      "investigate": false
+    },
+    {
+      "field": "complaint",
+      "distance": 0.022081236442696883,
+      "pvalue": 0.9694225505229817,
+      "holm_reject": false,
+      "investigate": false
+    }
+  ],
+  "unknown_tariff_share": 0.0,
+  "action": "KEEP_OBSERVING"
+}
